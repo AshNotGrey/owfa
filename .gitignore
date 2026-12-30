@@ -1,0 +1,5 @@
+.agents/
+docs/
+node_modules/
+dist
+.playwright-mcp
